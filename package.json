@@ -5,5 +5,23 @@
   },
   "devDependencies": {
     "@prisma/client": "^6.19.0"
-  }
+  },
+  "name": "tallernodeprisma",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node --watch ./src/app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JOELBUR19/TallerNodePrisma.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/JOELBUR19/TallerNodePrisma/issues"
+  },
+  "homepage": "https://github.com/JOELBUR19/TallerNodePrisma#readme"
 }
